@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-022848-C9A4-JoshiRustThueMorseFirstLongestStart",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $t=(t_m)_{m\\ge 0}$ be the zero-indexed Thue–Morse word, where $t_m$ is the parity of the number of ones in the binary expansion of $m$. A monochromatic arithmetic progression of positive difference $d$ and length $L\\ge 1$ starts at $s\\ge 0$ if $t_s=t_{s+d}=\\cdots=t_{s+(L-1)d}$. Let $A(d)$ be the greatest length attained over all starts and either letter, with $A(d)=\\infty$ if lengths are unbounded. When $A(d)$ is finite, let $i(d)$ be the least start attaining $A(d)$.\n\nConjecture 3.8 asks for the following three formulas for $i(d)$, paired here with the known maximum lengths $A(d)$ from the preceding paragraph of §3.2.2.\n\n$$\n\\begin{aligned}\nA(2^n+1)&=2^n+2,        & i(2^n+1)&=3\\cdot 2^{2n}-2^n-1 && (n\\ge 2),\\\\\nA(2^{2n}-1)&=2^{2n}+4, & i(2^{2n}-1)&=3\\cdot 2^{4n}-2^{2n}+1 && (n\\ge 1),\\\\\nA(2^{2n+1}-1)&=2^{2n+1}, & i(2^{2n+1}-1)&=2^{2n+1}-1 && (n\\ge 1).\n\\end{aligned}\n$$\n\nIn each family, the claimed start must attain the global maximum and every earlier start must have a shorter progression.",
+          "title": "Earliest starts of longest monochromatic progressions in the Thue–Morse word (Joshi–Rust, Conjecture 3.8)",
+          "value": "The formulas locate the first occurrence of a longest progression in each of three unbounded difference families. Joshi and Rust explain that their Walnut method cannot express the variable product needed to handle these varying maximum lengths."
+        },
+        "zh": {
+          "statement": "设 $t=(t_m)_{m\\ge 0}$ 是从零开始编号的 Thue–Morse 词，其中 $t_m$ 是 $m$ 的二进制展开中 $1$ 的个数的奇偶性。若 $t_s=t_{s+d}=\\cdots=t_{s+(L-1)d}$，则称从 $s\\ge 0$ 出发、公差 $d>0$、长度 $L\\ge 1$ 的等差数列为单色。令 $A(d)$ 为在所有起点、两种字母中可达到的最大长度。若长度无界，则记 $A(d)=\\infty$。当 $A(d)$ 有限时，令 $i(d)$ 为达到 $A(d)$ 的最小起点。\n\n猜想 3.8 求证下列三族的 $i(d)$ 公式。表中的已知最大长度 $A(d)$ 来自第 3.2.2 节猜想前一段。\n\n$$\n\\begin{aligned}\nA(2^n+1)&=2^n+2,        & i(2^n+1)&=3\\cdot 2^{2n}-2^n-1 && (n\\ge 2),\\\\\nA(2^{2n}-1)&=2^{2n}+4, & i(2^{2n}-1)&=3\\cdot 2^{4n}-2^{2n}+1 && (n\\ge 1),\\\\\nA(2^{2n+1}-1)&=2^{2n+1}, & i(2^{2n+1}-1)&=2^{2n+1}-1 && (n\\ge 1).\n\\end{aligned}\n$$\n\n每一族中，所给起点均须达到全局最大长度，且任何更早起点的单色等差数列都须更短。",
+          "title": "Thue–Morse 词中最长单色等差数列的最早起点（Joshi–Rust 猜想 3.8）",
+          "value": "这些公式在三族无界公差中精确定位最长单色等差数列的首次出现。原作者指出，当最大长度随公差变化时，他们使用的 Walnut 方法无法表达所需的变量乘积。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Gandhar Joshi",
+          "Dan Rust"
+        ],
+        "locator": "§3.2.2, Conjecture 3.8, p. 7. Definitions 2.2, 2.3 and 2.5 are on p. 3.",
+        "path": "README.md",
+        "prior_credit": "Joshi and Rust formulate the earliest-start conjecture. The maximum lengths are due to I. Aedo, U. Grimm, Y. Nagai and P. Staynova (2022), as credited in §3.2.2. TrureTuring proves the contextual conjunction for all three families in D5.S1.Words.ThueMorseMapFirstStart.result at the cited fixed revision.",
+        "revision": "9f80d112957e8a7ac22c1fb245d010ba05d94b54",
+        "sha256": "8cfa75d62c1cfec8103b5e5de81f120ce3a931e3ce4a4d0b70e3098081b53dfe"
+      },
+      "state": "preparing",
+      "target_digest": "6a63886e319fafb182314a85909ec36de7bb12336402b8fc7bc51c27ff6b99e3"
+    }
+  }
 }
