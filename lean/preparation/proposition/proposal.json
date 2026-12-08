@@ -1,0 +1,88 @@
+{
+  "clauses": [
+    {
+      "excerpt": "i(2^n+1)&=3\\cdot 2^{2n}-2^n-1",
+      "id": "plus",
+      "lean_fragment": "ThueMorseFirstStart.firstLongest (q + 1) (3 * q ^ 2 - q - 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "i(2^{2n}-1)&=3\\cdot 2^{4n}-2^{2n}+1",
+      "id": "minus-even",
+      "lean_fragment": "(Even e → ThueMorseFirstStart.firstLongest (q - 1) (3 * q ^ 2 - q + 1))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "i(2^{2n+1}-1)&=2^{2n+1}-1",
+      "id": "minus-odd",
+      "lean_fragment": "(Odd e → ThueMorseFirstStart.firstLongest (q - 1) (q - 1))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-9f80d112957e8a7ac22c1fb245d010ba05d94b54",
+  "reading": {
+    "en": {
+      "contribution": "For each indicated difference the formula names the least start attaining the global maximum over all starts and both letters. The exponent bounds come from the paragraph immediately above the conjecture.",
+      "credit": "Gandhar Joshi and Dan Rust posed the three earliest-start formulas in Conjecture 3.8 (2025). I. Aedo, U. Grimm, Y. Nagai and P. Staynova established the maximum lengths (2022). The cited fixed TrureTuring theorem proves all three formulas in the contextual exponent ranges.",
+      "motivation": "Conjecture 3.8 locates the first longest monochromatic progression in three unbounded difference families. Their varying maximum lengths require a variable product outside the method described in §3.2.2.",
+      "statement": "Let $t=(t_m)_{m\\ge 0}$ be the zero-indexed Thue–Morse word, where $t_m$ is the parity of the number of ones in the binary expansion of $m$. A monochromatic arithmetic progression of positive difference $d$ and length $L\\ge 1$ starts at $s\\ge 0$ if $t_s=t_{s+d}=\\cdots=t_{s+(L-1)d}$. Let $A(d)$ be the greatest length attained over all starts and either letter, with $A(d)=\\infty$ if lengths are unbounded. When $A(d)$ is finite, let $i(d)$ be the least start attaining $A(d)$.\n\nConjecture 3.8 asks for the following three formulas for $i(d)$, paired here with the known maximum lengths $A(d)$ from the preceding paragraph of §3.2.2.\n\n$$\n\\begin{aligned}\nA(2^n+1)&=2^n+2,        & i(2^n+1)&=3\\cdot 2^{2n}-2^n-1 && (n\\ge 2),\\\\\nA(2^{2n}-1)&=2^{2n}+4, & i(2^{2n}-1)&=3\\cdot 2^{4n}-2^{2n}+1 && (n\\ge 1),\\\\\nA(2^{2n+1}-1)&=2^{2n+1}, & i(2^{2n+1}-1)&=2^{2n+1}-1 && (n\\ge 1).\n\\end{aligned}\n$$\n\nIn each family, the claimed start must attain the global maximum and every earlier start must have a shorter progression.",
+      "title": "Earliest starts of longest monochromatic progressions in the Thue–Morse word (Joshi–Rust, Conjecture 3.8)"
+    },
+    "zh": {
+      "contribution": "每个公式给出在所有起点和两种字母中达到全局最大长度的最小起点。指数下界依照猜想前一段的最大长度公式。",
+      "credit": "Gandhar Joshi 与 Dan Rust 于 2025 年提出三组起点公式。I. Aedo、U. Grimm、Y. Nagai 和 P. Staynova 于 2022 年给出最大长度公式。所引固定提交中的 TrureTuring 定理证明了按上下文确定范围后的全部三族。",
+      "motivation": "猜想 3.8 确定三族无界公差下最长单色等差数列的首次出现。最大长度随公差变化，所需的变量乘积超出原文第 3.2.2 节所述 Walnut 方法的表达范围。",
+      "statement": "设 $t=(t_m)_{m\\ge 0}$ 是从零开始编号的 Thue–Morse 词，其中 $t_m$ 是 $m$ 的二进制展开中 $1$ 的个数的奇偶性。若 $t_s=t_{s+d}=\\cdots=t_{s+(L-1)d}$，则称从 $s\\ge 0$ 出发、公差 $d>0$、长度 $L\\ge 1$ 的等差数列为单色。令 $A(d)$ 为在所有起点、两种字母中可达到的最大长度。若长度无界，则记 $A(d)=\\infty$。当 $A(d)$ 有限时，令 $i(d)$ 为达到 $A(d)$ 的最小起点。\n\n猜想 3.8 求证下列三族的 $i(d)$ 公式。表中的已知最大长度 $A(d)$ 来自第 3.2.2 节猜想前一段。\n\n$$\n\\begin{aligned}\nA(2^n+1)&=2^n+2,        & i(2^n+1)&=3\\cdot 2^{2n}-2^n-1 && (n\\ge 2),\\\\\nA(2^{2n}-1)&=2^{2n}+4, & i(2^{2n}-1)&=3\\cdot 2^{4n}-2^{2n}+1 && (n\\ge 1),\\\\\nA(2^{2n+1}-1)&=2^{2n+1}, & i(2^{2n+1}-1)&=2^{2n+1}-1 && (n\\ge 1).\n\\end{aligned}\n$$\n\n每一族中，所给起点均须达到全局最大长度，且任何更早起点的单色等差数列都须更短。",
+      "title": "Thue–Morse 词中最长单色等差数列的最早起点（Joshi–Rust 猜想 3.8）"
+    }
+  },
+  "repository": "lean4human/L4H-20261208-022848-C9A4-JoshiRustThueMorseFirstLongestStart",
+  "review_scope": {
+    "boundary_cases": "The three smallest admissible exponents are 2, 2 and 3. The plus formula at e = 1 would give 9 at d = 3, inconsistent with i(3) = 45 in A342827.",
+    "correspondence": {
+      "conclusion": "The conjunction states all three earliest-start identities. Each entails actual attainment, a bound on every competing progression and exclusion of earlier maximal starts.",
+      "correspondence": "Put q = 2^e. For the three clauses substitute e = n, e = 2n and e = 2n+1, respectively. Then q^2 = 2^(2e). Every exponent in each contextual family is represented.",
+      "definitions": "The Boolean word is binary digit parity starting at index zero. At each natural start s, the progression uses its own symbol word s, hence both symbols are allowed. The indices s + j*d for j < L are precisely the L progression terms. A positive length attained at the candidate start bounds every attained length from above. Its exclusion at every earlier natural start makes the candidate the minimum from Definition 2.5.",
+      "hypotheses": "The first displayed formula uses n ≥ 2 and the other two use n ≥ 1. The target quantifies over e ≥ 2 and distinguishes even and odd exponents for q − 1.",
+      "reviewer": "site-review-zT1TuMQruvH-_Q1JoXxlw4ZT6PJTmvDFa6m0zb4gcNs",
+      "scope": "All three clauses in Conjecture 3.8. The maxima are known context and can be recovered using the witnesses from the cited fixed theorem.",
+      "source_statement": "Joshi–Rust, arXiv:2501.05830v2, §3.2.2, p. 7, Conjecture 3.8, with exponent ranges supplied by the immediately preceding maximum-length statements."
+    },
+    "dependencies": "The frozen statement imports Mathlib and defines its word and extrema locally. The separate TrureTuring proof reuses the same binary digit parity definition plus dyadic identities.",
+    "domains": "Natural starts, indices, lengths and exponents. The differences are strictly positive. The word maps each natural index to a Boolean letter.",
+    "nonvacuity": "The universal parameter families are each infinite. A witness length is explicitly required to be positive and attained, including at the smallest exponent of each family.",
+    "preparer": "site-publication-9f80d112957e8a7ac22c1fb245d010ba05d94b54",
+    "reviewer": "site-review-zT1TuMQruvH-_Q1JoXxlw4ZT6PJTmvDFa6m0zb4gcNs",
+    "source_sha256": "8cfa75d62c1cfec8103b5e5de81f120ce3a931e3ce4a4d0b70e3098081b53dfe",
+    "target_digest": "6a63886e319fafb182314a85909ec36de7bb12336402b8fc7bc51c27ff6b99e3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Gandhar Joshi",
+      "Dan Rust"
+    ],
+    "locator": "§3.2.2, Conjecture 3.8, p. 7. Definitions 2.2, 2.3 and 2.5 are on p. 3.",
+    "path": "README.md",
+    "prior_credit": "Joshi and Rust formulate the earliest-start conjecture. The maximum lengths are due to I. Aedo, U. Grimm, Y. Nagai and P. Staynova (2022), as credited in §3.2.2. TrureTuring proves the contextual conjunction for all three families in D5.S1.Words.ThueMorseMapFirstStart.result at the cited fixed revision.",
+    "revision": "9f80d112957e8a7ac22c1fb245d010ba05d94b54",
+    "sha256": "8cfa75d62c1cfec8103b5e5de81f120ce3a931e3ce4a4d0b70e3098081b53dfe"
+  },
+  "source_digest": "8cfa75d62c1cfec8103b5e5de81f120ce3a931e3ce4a4d0b70e3098081b53dfe",
+  "sources": {
+    "README.md": {
+      "sha256": "8cfa75d62c1cfec8103b5e5de81f120ce3a931e3ce4a4d0b70e3098081b53dfe"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\n/-- The zero-indexed Thue–Morse word, given by binary digit parity. -/\ndef ThueMorseFirstStart.word : Nat → Bool :=\n  Nat.binaryRec false fun bit _ parity => bit != parity\n\n/-- A length-`L` monochromatic arithmetic progression of difference `d` from `s`. -/\ndef ThueMorseFirstStart.monochromatic (d s L : Nat) : Prop :=\n  ∀ j < L, word (s + j * d) = word s\n\n/-- At `s` a positive length is attained, is globally maximal, and occurs first. -/\ndef ThueMorseFirstStart.firstLongest (d s : Nat) : Prop :=\n  ∃ L, 0 < L ∧ monochromatic d s L ∧\n    (∀ a N, monochromatic d a N → N ≤ L) ∧\n    (∀ a < s, ¬ monochromatic d a L)\n\n/-- Joshi–Rust Conjecture 3.8, with the exponent range from §3.2.2. -/\ndef wishpool_target_prop : Prop :=\n  ∀ e : Nat, 2 ≤ e →\n    let q := 2 ^ e\n    ThueMorseFirstStart.firstLongest (q + 1) (3 * q ^ 2 - q - 1) ∧\n      (Even e → ThueMorseFirstStart.firstLongest (q - 1) (3 * q ^ 2 - q + 1)) ∧\n      (Odd e → ThueMorseFirstStart.firstLongest (q - 1) (q - 1))\n",
+    "state": "preparing",
+    "target_digest": "6a63886e319fafb182314a85909ec36de7bb12336402b8fc7bc51c27ff6b99e3"
+  },
+  "target_id": "proposition"
+}

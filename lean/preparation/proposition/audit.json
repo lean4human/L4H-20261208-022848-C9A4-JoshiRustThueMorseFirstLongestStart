@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The contextual lower bound e ≥ 2 comes from the immediately preceding length theorem. At e = 1 the formula would give i(3) = 9, whereas the cited OEIS A342827 has i(3) = 45.",
+      "clause": "plus",
+      "conclusion": "The target gives i(2^n+1) = 3·2^(2n) − 2^n − 1. A positive length attained at the candidate start bounds every attained length from above. Its exclusion at every earlier natural start makes the candidate the minimum from Definition 2.5.",
+      "definitions": "The Boolean word is binary digit parity starting at index zero. At each natural start s, the progression uses its own symbol word s, hence both symbols are allowed. The indices s + j*d for j < L are precisely the L progression terms.",
+      "dependencies": "Definitions 2.2, 2.3 and 2.5 and Example 2.10 specify the objects. The adjacent paragraph credits Aedo et al. for the maximum length. The Lean target reconstructs the maximum from attainment and an all-start bound.",
+      "hypotheses": "Natural exponents in the contextual range make q ≥ 4, so the progression difference is positive and the arithmetic on natural numbers agrees with the formulas.",
+      "nonvacuity": "At e = 2, d = 5, the source maximum is 6 and the candidate first start is 43.",
+      "quantifiers": "Every natural n ≥ 2 corresponds to e = n, with q = 2^e.",
+      "scope_and_credit": "Gandhar Joshi and Dan Rust posed the three earliest-start formulas in Conjecture 3.8 (2025). I. Aedo, U. Grimm, Y. Nagai and P. Staynova established the maximum lengths (2022). The cited fixed TrureTuring theorem proves all three formulas in the contextual exponent ranges.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The smallest exponent e = 2 is included. The preceding length formula applies at this exponent and d = 3.",
+      "clause": "minus-even",
+      "conclusion": "Substituting e = 2n gives i(2^(2n)−1) = 3·2^(4n) − 2^(2n) + 1. A positive length attained at the candidate start bounds every attained length from above. Its exclusion at every earlier natural start makes the candidate the minimum from Definition 2.5.",
+      "definitions": "The Boolean word is binary digit parity starting at index zero. At each natural start s, the progression uses its own symbol word s, hence both symbols are allowed. The indices s + j*d for j < L are precisely the L progression terms.",
+      "dependencies": "Definitions 2.2, 2.3 and 2.5 and Example 2.10 specify the objects. The adjacent paragraph credits Aedo et al. for the maximum length. The Lean target reconstructs the maximum from attainment and an all-start bound.",
+      "hypotheses": "Natural exponents in the contextual range make q ≥ 4, so the progression difference is positive and the arithmetic on natural numbers agrees with the formulas.",
+      "nonvacuity": "At e = 2, d = 3, the source maximum is 8 and the candidate first start is 45.",
+      "quantifiers": "The even e ≥ 2 are exactly e = 2n with natural n ≥ 1.",
+      "scope_and_credit": "Gandhar Joshi and Dan Rust posed the three earliest-start formulas in Conjecture 3.8 (2025). I. Aedo, U. Grimm, Y. Nagai and P. Staynova established the maximum lengths (2022). The cited fixed TrureTuring theorem proves all three formulas in the contextual exponent ranges.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The smallest exponent e = 3 is included. The preceding odd-exponent length formula has exponent at least 2, so the contextual reading starts at e = 3.",
+      "clause": "minus-odd",
+      "conclusion": "Substituting e = 2n+1 gives i(2^(2n+1)−1) = 2^(2n+1) − 1. A positive length attained at the candidate start bounds every attained length from above. Its exclusion at every earlier natural start makes the candidate the minimum from Definition 2.5.",
+      "definitions": "The Boolean word is binary digit parity starting at index zero. At each natural start s, the progression uses its own symbol word s, hence both symbols are allowed. The indices s + j*d for j < L are precisely the L progression terms.",
+      "dependencies": "Definitions 2.2, 2.3 and 2.5 and Example 2.10 specify the objects. The adjacent paragraph credits Aedo et al. for the maximum length. The Lean target reconstructs the maximum from attainment and an all-start bound.",
+      "hypotheses": "Natural exponents in the contextual range make q ≥ 4, so the progression difference is positive and the arithmetic on natural numbers agrees with the formulas.",
+      "nonvacuity": "At e = 3, d = 7, the source maximum is 8 and the candidate first start is 7.",
+      "quantifiers": "The odd e ≥ 2 are exactly e = 2n + 1 with natural n ≥ 1.",
+      "scope_and_credit": "Gandhar Joshi and Dan Rust posed the three earliest-start formulas in Conjecture 3.8 (2025). I. Aedo, U. Grimm, Y. Nagai and P. Staynova established the maximum lengths (2022). The cited fixed TrureTuring theorem proves all three formulas in the contextual exponent ranges.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b849db6530aa3780a2adfc78d633422d407708c7eb62be651cea99c281c4cd17",
+  "repository": "lean4human/L4H-20261208-022848-C9A4-JoshiRustThueMorseFirstLongestStart",
+  "reviewer_operation": "site-review-zT1TuMQruvH-_Q1JoXxlw4ZT6PJTmvDFa6m0zb4gcNs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed PDF gives exactly three identities in Conjecture 3.8. Definitions 2.2, 2.3 and 2.5 and Example 2.10 fix the underlying word, longest length and minimum start. The frozen English and Chinese statements have identical formulas, ranges and scope. The contextual exponent limits are disclosed in both languages. The three clauses exhaust the display and each maps to its matching target conjunct.",
+  "source_digest": "8cfa75d62c1cfec8103b5e5de81f120ce3a931e3ce4a4d0b70e3098081b53dfe",
+  "target_id": "proposition"
+}
