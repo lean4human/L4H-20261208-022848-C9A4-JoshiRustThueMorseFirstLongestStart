@@ -24,6 +24,30 @@
           "value": "这些公式在三族无界公差中精确定位最长单色等差数列的首次出现。原作者指出，当最大长度随公差变化时，他们使用的 Walnut 方法无法表达所需的变量乘积。"
         }
       },
+      "review": {
+        "boundary_cases": "The three smallest admissible exponents are 2, 2 and 3. The plus formula at e = 1 would give 9 at d = 3, inconsistent with i(3) = 45 in A342827.",
+        "correspondence": {
+          "conclusion": "The conjunction states all three earliest-start identities. Each entails actual attainment, a bound on every competing progression and exclusion of earlier maximal starts.",
+          "correspondence": "Put q = 2^e. For the three clauses substitute e = n, e = 2n and e = 2n+1, respectively. Then q^2 = 2^(2e). Every exponent in each contextual family is represented.",
+          "definitions": "The Boolean word is binary digit parity starting at index zero. At each natural start s, the progression uses its own symbol word s, hence both symbols are allowed. The indices s + j*d for j < L are precisely the L progression terms. A positive length attained at the candidate start bounds every attained length from above. Its exclusion at every earlier natural start makes the candidate the minimum from Definition 2.5.",
+          "hypotheses": "The first displayed formula uses n ≥ 2 and the other two use n ≥ 1. The target quantifies over e ≥ 2 and distinguishes even and odd exponents for q − 1.",
+          "reviewer": "site-review-zT1TuMQruvH-_Q1JoXxlw4ZT6PJTmvDFa6m0zb4gcNs",
+          "scope": "All three clauses in Conjecture 3.8. The maxima are known context and can be recovered using the witnesses from the cited fixed theorem.",
+          "source_statement": "Joshi–Rust, arXiv:2501.05830v2, §3.2.2, p. 7, Conjecture 3.8, with exponent ranges supplied by the immediately preceding maximum-length statements."
+        },
+        "dependencies": "The frozen statement imports Mathlib and defines its word and extrema locally. The separate TrureTuring proof reuses the same binary digit parity definition plus dyadic identities.",
+        "domains": "Natural starts, indices, lengths and exponents. The differences are strictly positive. The word maps each natural index to a Boolean letter.",
+        "evidence": {
+          "audit_sha256": "140aa33fadf42c428f4a73fe127a4e3f235e54279c8df4fee840a293d3dab46a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b849db6530aa3780a2adfc78d633422d407708c7eb62be651cea99c281c4cd17"
+        },
+        "nonvacuity": "The universal parameter families are each infinite. A witness length is explicitly required to be positive and attained, including at the smallest exponent of each family.",
+        "preparer": "site-publication-9f80d112957e8a7ac22c1fb245d010ba05d94b54",
+        "reviewer": "site-review-zT1TuMQruvH-_Q1JoXxlw4ZT6PJTmvDFa6m0zb4gcNs",
+        "source_sha256": "8cfa75d62c1cfec8103b5e5de81f120ce3a931e3ce4a4d0b70e3098081b53dfe",
+        "target_digest": "6a63886e319fafb182314a85909ec36de7bb12336402b8fc7bc51c27ff6b99e3"
+      },
       "source": {
         "authors": [
           "Gandhar Joshi",
@@ -35,7 +59,7 @@
         "revision": "9f80d112957e8a7ac22c1fb245d010ba05d94b54",
         "sha256": "8cfa75d62c1cfec8103b5e5de81f120ce3a931e3ce4a4d0b70e3098081b53dfe"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "6a63886e319fafb182314a85909ec36de7bb12336402b8fc7bc51c27ff6b99e3"
     }
   }
